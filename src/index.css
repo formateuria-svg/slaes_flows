@@ -1,0 +1,58 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap');
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+:root {
+  --ring: 109 46 224;
+}
+* {
+  -webkit-font-smoothing: antialiased;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  background: #f6f4fb;
+  color: #141026;
+}
+/* Colorful subtle scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbb6fb;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a983f6;
+  background-clip: content-box;
+  border: 2px solid transparent;
+}
+.mesh-bg {
+  background-color: #f6f4fb;
+  background-image:
+    radial-gradient(at 8% 6%, rgba(138, 84, 239, 0.14) 0px, transparent 45%),
+    radial-gradient(at 92% 4%, rgba(34, 203, 167, 0.12) 0px, transparent 45%),
+    radial-gradient(at 78% 96%, rgba(255, 111, 77, 0.1) 0px, transparent 45%);
+}
+.glass {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.shimmer {
+  background: linear-gradient(90deg, #ece7f8 25%, #f6f2ff 37%, #ece7f8 63%);
+  background-size: 200% 100%;
+}
